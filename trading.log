@@ -1,0 +1,36 @@
+2026-02-16 13:46:00,293 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 13:46:01,652 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:14:29,264 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:14:31,121 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:16:20,702 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:16:22,075 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:16:39,832 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:16:40,444 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:19:34,162 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:19:34,162 | ERROR | trading_bot | Order Failed: API Secret required for private endpoints
+2026-02-16 14:26:09,518 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:26:10,672 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:27:33,755 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:27:34,862 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:29:32,704 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:29:33,605 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:30:13,603 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:30:14,354 | INFO | trading_bot | Order Response: {}
+2026-02-16 14:31:35,401 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:31:35,401 | ERROR | trading_bot | Order Failed: API Secret required for private endpoints
+2026-02-16 14:33:10,032 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:33:10,032 | ERROR | trading_bot | Order Failed: API Secret required for private endpoints
+2026-02-16 14:34:07,389 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:34:07,389 | ERROR | trading_bot | Order Failed: BinanceFuturesClient.place_order() got an unexpected keyword argument 'type'
+2026-02-16 14:35:53,766 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:35:54,750 | ERROR | trading_bot | Order Failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-16 14:38:14,912 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:38:14,912 | ERROR | trading_bot | Order Failed: BinanceFuturesClient.place_order() got an unexpected keyword argument 'type'
+2026-02-16 14:43:13,150 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-16 14:43:13,870 | ERROR | trading_bot | Order Failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-17 09:53:51,154 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-17 09:53:51,666 | ERROR | trading_bot | Order Failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-17 10:04:10,081 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-17 10:04:10,674 | ERROR | trading_bot | Order Failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-17 10:10:06,069 | INFO | trading_bot | Placing Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-17 10:10:06,311 | INFO | trading_bot | Order Response: {'orderId': 12330692875, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ5554f932023ea0e9f3229e', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771303206187}
